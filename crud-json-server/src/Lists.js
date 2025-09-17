@@ -13,7 +13,7 @@ function Lists(props) {
     );
   });
   return (
-    <table className="table table-stripped">
+    <table className="table table-striped">
       <thead>
         <tr>
           <th>#</th>
