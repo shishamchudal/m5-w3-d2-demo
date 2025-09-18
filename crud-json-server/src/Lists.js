@@ -1,4 +1,5 @@
 import React from "react";
+import UpdateList from "./UpdateList";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 function Lists(props) {
@@ -9,6 +10,15 @@ function Lists(props) {
         <td>{element.id}</td>
         <td>{element.title}</td>
         <td>{element.author}</td>
+        <td>
+          <UpdateList
+            elementId={element.id}
+            singledata={props.singledata}
+            getList={props.getList}
+            updateList={props.updateList}
+            handleChange={props.handleChange}
+          ></UpdateList>
+        </td>
       </tr>
     );
   });
@@ -25,7 +35,7 @@ function Lists(props) {
       </thead>
       <tbody>{listrows}</tbody>
     </table>
-  )
+  );
 }
 
 export default Lists;
